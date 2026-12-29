@@ -50,7 +50,7 @@
 }
 
 .stat-card span:not(.stat-icon) {
-  font-size: 11.5px;
+  font-size: 13.5px;
   font-weight: 600;
   line-height: 1.35;
   color: var(--muted);
@@ -58,7 +58,7 @@
 
 .stat-card strong {
   margin-top: 2px;
-  font-size: 21px;
+  font-size: 23px;
   font-weight: 800;
   line-height: 1.25;
   letter-spacing: -0.03em;
@@ -68,7 +68,7 @@
 
 .stat-card small {
   margin-top: 2px;
-  font-size: 10.5px;
+  font-size: 12.5px;
   line-height: 1.35;
   color: #8a988e;
 }
@@ -149,7 +149,7 @@
 }
 
 .bed-title h3 {
-  font-size: 16px;
+  font-size: 17.5px;
   font-weight: 800;
   line-height: 1.3;
   letter-spacing: -0.02em;
@@ -162,7 +162,7 @@
   flex-wrap: wrap;
   gap: 3px;
   margin-top: 3px;
-  font-size: 11.5px;
+  font-size: 13.5px;
   line-height: 1.45;
   color: var(--muted);
 }
@@ -189,7 +189,7 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  font-size: 11.5px;
+  font-size: 13.5px;
   font-weight: 700;
   color: #567060;
 }
@@ -211,7 +211,7 @@
   align-items: center;
   gap: 4px;
   min-width: 0;
-  font-size: 9.5px;
+  font-size: 12.5px;
   font-weight: 600;
   line-height: 1.2;
   color: #9aa79d;
@@ -264,14 +264,14 @@
   display: flex;
   align-items: center;
   gap: 4px;
-  font-size: 10px;
+  font-size: 12.5px;
   font-weight: 600;
   line-height: 1.3;
   color: #7e8e82;
 }
 
 .bed-stats strong {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 800;
   line-height: 1.35;
   color: #2b3c30;
@@ -282,7 +282,7 @@
   display: flex;
   align-items: flex-start;
   gap: 6px;
-  font-size: 11.5px;
+  font-size: 13.5px;
   line-height: 1.5;
   color: #64766a;
 }
@@ -331,14 +331,14 @@
 .progress-ring span {
   position: relative;
   z-index: 1;
-  font-size: 14px;
+  font-size: 15.5px;
   font-weight: 800;
   letter-spacing: -0.02em;
   color: #1c5a35;
 }
 
 .schedule-progress h2 {
-  font-size: 17px;
+  font-size: 18.5px;
   font-weight: 800;
   line-height: 1.3;
   letter-spacing: -0.02em;
@@ -346,7 +346,7 @@
 
 .schedule-progress p {
   margin-top: 4px;
-  font-size: 12.5px;
+  font-size: 15px;
   line-height: 1.5;
   color: var(--muted);
 }
@@ -374,14 +374,14 @@
 }
 
 .summary-stats span {
-  font-size: 10.5px;
+  font-size: 12.5px;
   font-weight: 600;
   line-height: 1.35;
   color: var(--muted);
 }
 
 .summary-stats strong {
-  font-size: 19px;
+  font-size: 21px;
   font-weight: 800;
   line-height: 1.25;
   letter-spacing: -0.02em;
@@ -403,7 +403,7 @@
   border-radius: 999px;
   background: #fff;
   box-shadow: var(--shadow-soft);
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 700;
   color: #5e6f63;
   transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
@@ -421,7 +421,7 @@
   padding: 0 6px;
   border-radius: 999px;
   background: #eff4ec;
-  font-size: 10.5px;
+  font-size: 12.5px;
   font-weight: 800;
   color: #52705b;
 }
@@ -497,7 +497,7 @@
 }
 
 .task-body h3 {
-  font-size: 14.5px;
+  font-size: 16px;
   font-weight: 800;
   line-height: 1.4;
   letter-spacing: -0.01em;
@@ -522,7 +522,7 @@
   align-items: center;
   padding: 3px 8px;
   border-radius: 999px;
-  font-size: 10px;
+  font-size: 12.5px;
   font-weight: 800;
 }
 
@@ -531,7 +531,7 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  font-size: 11.5px;
+  font-size: 13.5px;
   font-weight: 600;
   color: #6f8074;
 }
@@ -542,7 +542,7 @@
 
 .task-note {
   margin-top: 6px;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.5;
   color: #6c7d71;
 }
@@ -612,7 +612,7 @@
 
 .guide-hero p {
   max-width: 450px;
-  font-size: 13px;
+  font-size: 15.5px;
   line-height: 1.6;
   color: rgba(238, 248, 235, 0.84);
 }
@@ -698,14 +698,14 @@
 }
 
 .care-text strong {
-  font-size: 14px;
+  font-size: 15.5px;
   font-weight: 800;
   line-height: 1.3;
   letter-spacing: -0.01em;
 }
 
 .care-text span {
-  font-size: 11.5px;
+  font-size: 13.5px;
   line-height: 1.4;
   color: var(--muted);
 }
@@ -718,7 +718,7 @@
   padding: 4px 8px;
   border-radius: 999px;
   background: #f3f7f0;
-  font-size: 10px;
+  font-size: 12.5px;
   font-weight: 700;
   color: #5b7262;
   white-space: nowrap;
@@ -760,7 +760,7 @@
 .care-body li {
   position: relative;
   padding-left: 21px;
-  font-size: 12.5px;
+  font-size: 15px;
   line-height: 1.55;
   color: #56695d;
   counter-increment: care;
@@ -777,7 +777,7 @@
   place-items: center;
   border-radius: 50%;
   background: #eaf6e3;
-  font-size: 9px;
+  font-size: 12.5px;
   font-weight: 800;
   color: #2d7a40;
 }
@@ -819,7 +819,7 @@
 }
 
 .stage-number {
-  font-size: 26px;
+  font-size: 28.5px;
   font-weight: 800;
   line-height: 1;
   letter-spacing: -0.05em;
@@ -834,13 +834,13 @@
 }
 
 .stage-range {
-  font-size: 10.5px;
+  font-size: 12.5px;
   font-weight: 600;
   color: #809085;
 }
 
 .stage-guide h3 {
-  font-size: 15.5px;
+  font-size: 17px;
   font-weight: 800;
   line-height: 1.35;
   letter-spacing: -0.015em;
@@ -848,7 +848,7 @@
 
 .stage-guide > p {
   margin-top: 5px;
-  font-size: 12.5px;
+  font-size: 15px;
   line-height: 1.55;
   color: var(--muted);
 }
@@ -866,7 +866,7 @@
   display: flex;
   align-items: flex-start;
   gap: 7px;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.5;
   color: #4d6154;
 }
@@ -939,12 +939,12 @@
 }
 
 .upload-empty strong {
-  font-size: 14px;
+  font-size: 15.5px;
   font-weight: 800;
 }
 
 .upload-empty span:last-child {
-  font-size: 11.5px;
+  font-size: 13.5px;
   line-height: 1.5;
   color: var(--muted);
 }
@@ -1026,7 +1026,7 @@
   border-radius: 999px;
   background: rgba(10, 32, 20, 0.82);
   backdrop-filter: blur(8px);
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
   color: #eaf8e2;
   white-space: nowrap;
@@ -1050,7 +1050,7 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 6px 8px;
-  font-size: 11.5px;
+  font-size: 13.5px;
   color: var(--muted);
 }
 
@@ -1059,7 +1059,7 @@
   border: 1px solid var(--line);
   border-radius: 999px;
   background: #fff;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
   color: #4f6657;
   transition: border-color 0.18s ease, background 0.18s ease, color 0.18s ease;
@@ -1084,7 +1084,7 @@
   align-items: flex-start;
   gap: 6px;
   margin-top: auto;
-  font-size: 11.5px;
+  font-size: 13.5px;
   line-height: 1.5;
   color: #738377;
 }
@@ -1126,14 +1126,14 @@
 }
 
 .result-placeholder h3 {
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 800;
   line-height: 1.3;
   letter-spacing: -0.02em;
 }
 
 .result-placeholder p {
-  font-size: 12.8px;
+  font-size: 15px;
   line-height: 1.6;
   color: #62756a;
 }
@@ -1154,7 +1154,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 12.3px;
+  font-size: 14.5px;
   font-weight: 600;
   line-height: 1.45;
   color: #4b6153;
@@ -1168,14 +1168,14 @@
   place-items: center;
   border-radius: 50%;
   background: #f0f6ec;
-  font-size: 10.5px;
+  font-size: 12.5px;
   font-weight: 800;
   color: var(--green-700);
 }
 
 .mini-disclaimer {
   margin-top: 4px;
-  font-size: 10.5px !important;
+  font-size: 12.5px !important;
   color: #8b998f !important;
 }
 
@@ -1196,13 +1196,13 @@
 }
 
 .result-loading h3 {
-  font-size: 17px;
+  font-size: 18.5px;
   font-weight: 800;
   letter-spacing: -0.02em;
 }
 
 .result-loading p {
-  font-size: 12.5px;
+  font-size: 15px;
   color: var(--muted);
 }
 
@@ -1252,7 +1252,7 @@
   padding: 5px 10px;
   border-radius: 999px;
   background: #fff0d8;
-  font-size: 10.5px;
+  font-size: 12.5px;
   font-weight: 800;
   color: #a56505;
   white-space: nowrap;
@@ -1306,7 +1306,7 @@
 }
 
 .result-title-row h3 {
-  font-size: 20px;
+  font-size: 22px;
   font-weight: 800;
   line-height: 1.25;
   letter-spacing: -0.025em;
@@ -1314,7 +1314,7 @@
 
 .result-title-row p {
   margin-top: 2px;
-  font-size: 11px;
+  font-size: 13px;
   color: #849389;
 }
 
@@ -1328,7 +1328,7 @@
   display: flex;
   justify-content: space-between;
   gap: 10px;
-  font-size: 11.5px;
+  font-size: 13.5px;
   font-weight: 600;
   color: #6d7e72;
 }
@@ -1362,14 +1362,14 @@
 }
 
 .result-summary {
-  font-size: 12.8px;
+  font-size: 15px;
   line-height: 1.62;
   color: #52655a;
 }
 
 .result-content h4 {
   margin-top: 2px;
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 800;
   color: #263b2d;
 }
@@ -1395,13 +1395,13 @@
   margin-top: 1px;
   border-radius: 7px;
   background: #eef7e9;
-  font-size: 10.5px;
+  font-size: 12.5px;
   font-weight: 800;
   color: #247940;
 }
 
 .action-list p {
-  font-size: 12.3px;
+  font-size: 14.5px;
   line-height: 1.55;
   color: #4d6154;
 }
@@ -1414,7 +1414,7 @@
   border: 1px solid #eaf0e6;
   border-radius: 12px;
   background: #f7f9f4;
-  font-size: 10.8px;
+  font-size: 12.5px;
   line-height: 1.5;
   color: #7e8e83;
 }
@@ -1479,7 +1479,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 11.5px;
+  font-size: 13.5px;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1496,7 +1496,7 @@
 
 .money-hero-main p {
   max-width: 520px;
-  font-size: 12.5px;
+  font-size: 15px;
   line-height: 1.55;
   color: rgba(238, 248, 235, 0.8);
 }
@@ -1524,7 +1524,7 @@
 
 .money-hero-stats span {
   display: block;
-  font-size: 10.5px;
+  font-size: 12.5px;
   font-weight: 600;
   color: rgba(255, 255, 255, 0.66);
   white-space: nowrap;
@@ -1533,7 +1533,7 @@
 .money-hero-stats strong {
   display: block;
   margin-top: 2px;
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 800;
   letter-spacing: -0.02em;
   white-space: nowrap;
@@ -1563,7 +1563,7 @@
 }
 
 .card-head-row h2 {
-  font-size: 17px;
+  font-size: 18.5px;
   font-weight: 800;
   line-height: 1.3;
   letter-spacing: -0.02em;
@@ -1571,7 +1571,7 @@
 
 .card-head-row p {
   margin-top: 4px;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.5;
   color: var(--muted);
 }
@@ -1589,7 +1589,7 @@
   border: 1px solid #eaf0e6;
   border-radius: 13px;
   background: #f7faf4;
-  font-size: 11.5px;
+  font-size: 13.5px;
   line-height: 1.55;
   color: #76867b;
 }
@@ -1624,7 +1624,7 @@
 
 .breakdown-list dt,
 .projection-list dt {
-  font-size: 12.5px;
+  font-size: 15px;
   line-height: 1.45;
   color: #62756a;
 }
@@ -1632,7 +1632,7 @@
 .breakdown-list dd,
 .projection-list dd {
   margin: 0;
-  font-size: 12.8px;
+  font-size: 15px;
   font-weight: 700;
   color: #23372a;
   white-space: nowrap;
@@ -1665,14 +1665,14 @@
 }
 
 .profit-row dt {
-  font-size: 13px;
+  font-size: 15.5px;
   font-weight: 800;
   color: #1b5c35;
 }
 
 .profit-row dd {
   margin: 0;
-  font-size: 17px;
+  font-size: 18.5px;
   font-weight: 800;
   letter-spacing: -0.02em;
   color: #1b6a3b;
@@ -1704,7 +1704,7 @@
 }
 
 .compare-bars span {
-  font-size: 10.5px;
+  font-size: 12.5px;
   font-weight: 700;
   color: #7a8b7f;
 }
@@ -1754,7 +1754,7 @@
 }
 
 .insight-card h2 {
-  font-size: 14.5px;
+  font-size: 16px;
   font-weight: 800;
   line-height: 1.3;
   color: #4c3f27;
@@ -1770,7 +1770,7 @@
 .insight-card li {
   position: relative;
   padding-left: 14px;
-  font-size: 12.3px;
+  font-size: 14.5px;
   line-height: 1.55;
   color: #65583d;
 }
@@ -1830,13 +1830,13 @@
 }
 
 .next-link strong {
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 800;
   line-height: 1.35;
 }
 
 .next-link small {
-  font-size: 10.5px;
+  font-size: 12.5px;
   line-height: 1.4;
   color: var(--muted);
 }
@@ -1877,7 +1877,7 @@
 }
 
 .harvest-date strong {
-  font-size: 22px;
+  font-size: 24px;
   font-weight: 800;
   letter-spacing: -0.03em;
   color: #1c5f37;
@@ -1885,7 +1885,7 @@
 
 .harvest-date span {
   margin-top: 3px;
-  font-size: 10.5px;
+  font-size: 12.5px;
   font-weight: 800;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -1894,7 +1894,7 @@
 
 .harvest-date small {
   margin-top: 3px;
-  font-size: 9.5px;
+  font-size: 12.5px;
   font-weight: 600;
   color: #90a093;
 }
@@ -1912,7 +1912,7 @@
 }
 
 .harvest-top h3 {
-  font-size: 14.5px;
+  font-size: 16px;
   font-weight: 800;
   line-height: 1.35;
   letter-spacing: -0.01em;
@@ -1924,7 +1924,7 @@
   align-items: center;
   padding: 3px 8px;
   border-radius: 999px;
-  font-size: 10px;
+  font-size: 12.5px;
   font-weight: 800;
   white-space: nowrap;
 }
@@ -1956,7 +1956,7 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   color: #5e7265;
 }
@@ -1967,7 +1967,7 @@
 
 .harvest-note {
   margin-top: 5px;
-  font-size: 11.5px;
+  font-size: 13.5px;
   line-height: 1.5;
   color: #7b8b80;
 }
@@ -1981,7 +1981,7 @@
 }
 
 .harvest-right strong {
-  font-size: 16px;
+  font-size: 17.5px;
   font-weight: 800;
   letter-spacing: -0.02em;
   color: #1c5f37;
@@ -1989,7 +1989,7 @@
 }
 
 .harvest-right > span {
-  font-size: 10.5px;
+  font-size: 12.5px;
   color: #8a988e;
 }
 
@@ -2014,14 +2014,14 @@
 }
 
 .harvest-tip h2 {
-  font-size: 13.5px;
+  font-size: 16px;
   font-weight: 800;
   line-height: 1.35;
 }
 
 .harvest-tip p {
   margin-top: 2px;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.55;
   color: var(--muted);
 }
@@ -2075,7 +2075,7 @@
   border: 1px solid rgba(255, 255, 255, 0.8);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.68);
-  font-size: 10.5px;
+  font-size: 12.5px;
   font-weight: 800;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -2093,7 +2093,7 @@
 
 .plan-hero p {
   max-width: 540px;
-  font-size: 13px;
+  font-size: 15.5px;
   line-height: 1.6;
   color: #3d5c47;
 }
@@ -2113,7 +2113,7 @@
   border: 1px solid rgba(255, 255, 255, 0.75);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.6);
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
   color: #225a37;
 }
@@ -2144,13 +2144,13 @@
 }
 
 .readiness-card strong {
-  font-size: 13.5px;
+  font-size: 16px;
   font-weight: 800;
   color: var(--ink);
 }
 
 .readiness-card span {
-  font-size: 11.5px;
+  font-size: 13.5px;
   line-height: 1.4;
   color: var(--muted);
 }
@@ -2225,13 +2225,13 @@
 }
 
 .market-text strong {
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 800;
   line-height: 1.3;
 }
 
 .market-text small {
-  font-size: 10.5px;
+  font-size: 12.5px;
   line-height: 1.4;
   color: var(--muted);
 }
@@ -2273,7 +2273,7 @@
 }
 
 .market-tip strong {
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 800;
   line-height: 1.4;
   color: #4c3f27;
@@ -2281,7 +2281,7 @@
 
 .market-tip p {
   margin-top: 2px;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.55;
   color: #716348;
 }
@@ -2346,7 +2346,7 @@
 }
 
 .check-text strong {
-  font-size: 12.8px;
+  font-size: 15px;
   font-weight: 700;
   line-height: 1.4;
   color: #2c4033;
@@ -2357,7 +2357,7 @@
 }
 
 .check-text span {
-  font-size: 11.5px;
+  font-size: 13.5px;
   line-height: 1.45;
   color: var(--muted);
 }
@@ -2438,11 +2438,11 @@
   }
 
   .guide-hero h2 {
-    font-size: 26px;
+    font-size: 28.5px;
   }
 
   .guide-hero p {
-    font-size: 12.3px;
+    font-size: 14.5px;
   }
 
   .guide-hero-img {
@@ -2489,7 +2489,7 @@
   }
 
   .stat-card strong {
-    font-size: 19px;
+    font-size: 21px;
   }
 
   .stat-card small {
@@ -2504,7 +2504,7 @@
   }
 
   .bed-title h3 {
-    font-size: 15px;
+    font-size: 16.5px;
   }
 
   .bed-stats {
@@ -2513,15 +2513,15 @@
   }
 
   .bed-stats strong {
-    font-size: 11.5px;
+    font-size: 13.5px;
   }
 
   .bed-stats span {
-    font-size: 9.5px;
+    font-size: 12.5px;
   }
 
   .stage-step {
-    font-size: 9px;
+    font-size: 12.5px;
   }
 
   .schedule-summary {
@@ -2543,11 +2543,11 @@
   }
 
   .progress-ring span {
-    font-size: 12.5px;
+    font-size: 15px;
   }
 
   .schedule-progress h2 {
-    font-size: 15.5px;
+    font-size: 17px;
   }
 
   .summary-stats {
@@ -2562,7 +2562,7 @@
   }
 
   .summary-stats strong {
-    font-size: 17px;
+    font-size: 18.5px;
   }
 
   .filter-chips {
@@ -2571,7 +2571,7 @@
 
   .filter-chip {
     padding: 7px 10px;
-    font-size: 11.5px;
+    font-size: 13.5px;
   }
 
   .task-card {
@@ -2593,7 +2593,7 @@
   }
 
   .task-body h3 {
-    font-size: 13.5px;
+    font-size: 16px;
   }
 
   .task-delete {
@@ -2612,11 +2612,11 @@
   }
 
   .guide-hero h2 {
-    font-size: 24px;
+    font-size: 26.5px;
   }
 
   .guide-hero p {
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.55;
   }
 
@@ -2661,7 +2661,7 @@
   }
 
   .scan-status {
-    font-size: 10px;
+    font-size: 12.5px;
     padding: 6px 9px;
   }
 
@@ -2670,13 +2670,13 @@
   }
 
   .detect-actions .btn {
-    font-size: 12px;
+    font-size: 14px;
     padding: 10px 8px;
     border-radius: 12px;
   }
 
   .result-title-row h3 {
-    font-size: 18.5px;
+    font-size: 20.5px;
   }
 
   .money-hero {
@@ -2685,7 +2685,7 @@
   }
 
   .money-hero-main strong {
-    font-size: 34px;
+    font-size: 37.5px;
   }
 
   .money-hero-stats {
@@ -2699,7 +2699,7 @@
   }
 
   .money-hero-stats strong {
-    font-size: 16px;
+    font-size: 17.5px;
   }
 
   .form-card,
@@ -2712,7 +2712,7 @@
   }
 
   .card-head-row h2 {
-    font-size: 16px;
+    font-size: 17.5px;
   }
 
   .breakdown-list > div,
@@ -2722,12 +2722,12 @@
 
   .breakdown-list dt,
   .projection-list dt {
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .breakdown-list dd,
   .projection-list dd {
-    font-size: 12.3px;
+    font-size: 14.5px;
   }
 
   .profit-row {
@@ -2735,7 +2735,7 @@
   }
 
   .profit-row dd {
-    font-size: 16px;
+    font-size: 17.5px;
   }
 
   .next-links {
@@ -2755,23 +2755,23 @@
   }
 
   .harvest-date strong {
-    font-size: 19px;
+    font-size: 21px;
   }
 
   .harvest-date span {
-    font-size: 9.5px;
+    font-size: 12.5px;
   }
 
   .harvest-date small {
-    font-size: 9px;
+    font-size: 12.5px;
   }
 
   .harvest-top h3 {
-    font-size: 13.5px;
+    font-size: 16px;
   }
 
   .harvest-right strong {
-    font-size: 14.5px;
+    font-size: 16px;
   }
 
   .harvest-tip .btn {
@@ -2783,11 +2783,11 @@
   }
 
   .plan-hero h2 {
-    font-size: 25px;
+    font-size: 27.5px;
   }
 
   .plan-hero p {
-    font-size: 12.5px;
+    font-size: 15px;
   }
 
   .readiness-card {
@@ -2814,15 +2814,15 @@
 
   .filter-chip {
     padding: 6px 9px;
-    font-size: 11px;
+    font-size: 13px;
   }
 
   .feature-text span {
-    font-size: 11px;
+    font-size: 13px;
   }
 
   .care-text span {
-    font-size: 11px;
+    font-size: 13px;
   }
 
   .bed-icon {
@@ -2840,6 +2840,6 @@
   }
 
   .harvest-right strong {
-    font-size: 13.5px;
+    font-size: 16px;
   }
 }
