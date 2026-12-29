@@ -9,8 +9,8 @@ import {
   CheckCircle2,
   ClipboardList,
   Home as HomeIcon,
-  Lightbulb,
   Lock,
+  PlayCircle,
   Sprout,
 } from 'lucide-react'
 import type {
@@ -31,6 +31,7 @@ import Guide from './pages/Guide'
 import Profit from './pages/Profit'
 import Harvest from './pages/Harvest'
 import Plan from './pages/Plan'
+import Media from './pages/Media'
 
 interface AppData {
   beds: GardenBed[]
@@ -53,6 +54,7 @@ const NAV_MAIN: NavItem[] = [
   { view: 'garden', label: 'Kebun Saya', icon: Sprout },
   { view: 'schedule', label: 'Jadwal Perawatan', icon: CalendarCheck2 },
   { view: 'guide', label: 'Panduan & Deteksi', icon: BookOpenText },
+  { view: 'media', label: 'Tutorial & Ebook', icon: PlayCircle },
 ]
 
 const NAV_BUSINESS: NavItem[] = [
@@ -74,6 +76,7 @@ const PAGE_TITLES: Record<View, string> = {
   garden: 'Kebun Saya',
   schedule: 'Jadwal Perawatan',
   guide: 'Panduan & Deteksi',
+  media: 'Tutorial & Ebook',
   profit: 'Hitung Keuntungan',
   harvest: 'Catatan Panen',
   plan: 'Rencana Usaha',
@@ -206,8 +209,6 @@ export default function App() {
         >
           <Logo />
         </button>
-        <p className="sidebar-intro">Teman setia merawat cabai, dari benih sampai panen.</p>
-
         <nav className="side-nav" aria-label="Navigasi utama">
           <span className="nav-group-label">Menu Utama</span>
           {NAV_MAIN.map((item) => {
@@ -249,16 +250,6 @@ export default function App() {
           })}
         </nav>
 
-        <div className="side-tip">
-          <img src="/images/seedlings.jpg" alt="" />
-          <div className="side-tip-content">
-            <span>
-              <Lightbulb size={13} /> Tips hari ini
-            </span>
-            <p>Periksa balik daun pada pagi hari. Hama sering bersembunyi di sana.</p>
-          </div>
-        </div>
-
         <div className="side-foot">
           <Lock size={13} /> Data tersimpan di perangkat ini
         </div>
@@ -274,21 +265,14 @@ export default function App() {
           >
             <Logo />
           </button>
-          <span className="saved-chip">
-            <CheckCircle2 size={14} /> Tersimpan
+          <span className="saved-chip" role="status" aria-label="Data tersimpan di perangkat">
+            <CheckCircle2 size={15} />
           </span>
         </header>
 
         <main className="main">
           <div className="page-wrap" key={view}>
-            {view === 'home' && (
-              <Home
-                beds={data.beds}
-                tasks={data.tasks}
-                onNavigate={setView}
-                onToggleTask={toggleTask}
-              />
-            )}
+            {view === 'home' && <Home beds={data.beds} onNavigate={setView} />}
             {view === 'garden' && (
               <Garden
                 beds={data.beds}
@@ -307,7 +291,8 @@ export default function App() {
                 notify={notify}
               />
             )}
-            {view === 'guide' && <Guide />}
+            {view === 'guide' && <Guide onNavigate={setView} />}
+            {view === 'media' && <Media />}
             {view === 'profit' && (
               <Profit
                 finance={data.finance}
@@ -349,13 +334,14 @@ export default function App() {
               key={item.view}
               type="button"
               className={`bottom-link ${active ? 'active' : ''}`}
+              aria-label={item.label}
+              title={item.label}
               aria-current={active ? 'page' : undefined}
               onClick={() => setView(item.view)}
             >
               <span className="bottom-icon">
                 <Icon size={21} />
               </span>
-              {item.label}
             </button>
           )
         })}

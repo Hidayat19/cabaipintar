@@ -48,6 +48,7 @@ export interface CareGuide {
   id: string
   title: string
   subtitle: string
+  image: string
   frequency: string
   details: string[]
 }
@@ -56,7 +57,8 @@ export const CARE_GUIDES: CareGuide[] = [
   {
     id: 'siram',
     title: 'Penyiraman',
-    subtitle: 'Atur air agar tanah lembap, tidak becek.',
+    subtitle: 'Waktu & takaran yang tepat',
+    image: '/images/care-siram.jpg',
     frequency: '1–2× sehari',
     details: [
       'Siram pagi atau sore saat permukaan tanah mulai terasa kering.',
@@ -67,7 +69,8 @@ export const CARE_GUIDES: CareGuide[] = [
   {
     id: 'pupuk',
     title: 'Pemupukan',
-    subtitle: 'Berikan nutrisi sesuai fase pertumbuhan.',
+    subtitle: 'Jenis, dosis, dan jadwal',
+    image: '/images/care-pupuk.jpg',
     frequency: '7–10 hari sekali',
     details: [
       'Pupuk dasar: gunakan pupuk kandang matang atau kompos saat mengolah lahan.',
@@ -78,7 +81,8 @@ export const CARE_GUIDES: CareGuide[] = [
   {
     id: 'hama',
     title: 'Pengendalian Hama',
-    subtitle: 'Cegah lebih awal dengan pemeriksaan rutin.',
+    subtitle: 'Cara aman & efektif',
+    image: '/images/care-hama.jpg',
     frequency: '2–3× seminggu',
     details: [
       'Periksa balik daun pada pagi hari. Hama sering bersembunyi di sana.',
@@ -89,7 +93,8 @@ export const CARE_GUIDES: CareGuide[] = [
   {
     id: 'rutin',
     title: 'Perawatan Berkala',
-    subtitle: 'Rapikan tanaman agar tumbuh optimal.',
+    subtitle: 'Langkah perawatan rutin',
+    image: '/images/care-rutin.jpg',
     frequency: 'Setiap minggu',
     details: [
       'Pasang ajir saat tanaman mulai tinggi agar batang tidak roboh.',

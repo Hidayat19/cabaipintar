@@ -6,34 +6,22 @@ import {
   type DragEvent,
 } from 'react'
 import {
-  BookOpenText,
-  Bug,
+  ArrowRight,
   Camera,
   CheckCircle2,
   ChevronDown,
-  Clock,
-  Droplets,
   ImagePlus,
-  Leaf,
   Lightbulb,
+  PlayCircle,
   RefreshCw,
   ScanLine,
   ShieldAlert,
   ShieldCheck,
-  Sprout,
-  Wrench,
 } from 'lucide-react'
 import { CARE_GUIDES, STAGES, STAGE_GUIDES } from '../data'
-import type { DetectionResult, StageKey } from '../types'
+import type { DetectionResult, StageKey, View } from '../types'
 import { analyzeLeafPhoto } from '../lib/detect'
 import PageHead from '../components/PageHead'
-
-const CARE_ICONS: Record<string, typeof Droplets> = {
-  siram: Droplets,
-  pupuk: Sprout,
-  hama: Bug,
-  rutin: Wrench,
-}
 
 type SampleKind = 'spot' | 'curl'
 
@@ -49,8 +37,9 @@ const SAMPLES: Record<SampleKind, { src: string; name: string }> = {
   curl: { src: '/images/leaf-curl.jpg', name: 'Contoh daun menguning' },
 }
 
-export default function Guide() {
+export default function Guide({ onNavigate }: { onNavigate: (view: View) => void }) {
   const [openCare, setOpenCare] = useState<string | null>('siram')
+  const [openStage, setOpenStage] = useState<string | null>(null)
   const [picked, setPicked] = useState<PickedImage | null>(null)
   const [result, setResult] = useState<DetectionResult | null>(null)
   const [analyzing, setAnalyzing] = useState(false)
@@ -137,10 +126,7 @@ export default function Guide() {
 
   return (
     <div className="page">
-      <PageHead
-        title="Panduan & Deteksi"
-        subtitle="Langkah perawatan lengkap dan alat bantu untuk memeriksa kondisi daun cabai."
-      />
+      <PageHead title="Panduan Perawatan" />
 
       <section className="guide-hero" aria-labelledby="guide-hero-title">
         <img
@@ -149,36 +135,35 @@ export default function Guide() {
           alt="Tanaman cabai berbuah lebat dalam keranjang"
         />
         <div className="guide-hero-content">
-          <span className="hero-chip">
-            <BookOpenText size={13} /> Panduan Perawatan Tanaman Cabai
-          </span>
-          <h2 id="guide-hero-title">Rawat dari bibit sampai panen.</h2>
-          <p>
-            Ikuti langkah perawatan yang terstruktur dan sesuai fase pertumbuhan. Semua tips
-            disusun sederhana agar mudah dipraktikkan di rumah.
-          </p>
+          <h2 id="guide-hero-title">Panduan Perawatan Tanaman Cabai</h2>
           <button
             type="button"
             className="btn btn-lime"
             onClick={() =>
-              document.getElementById('tahapan')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+              document.getElementById('perawatan')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
             }
           >
-            Lihat Tahapan <ChevronDown size={17} />
+            Lihat Panduan <ArrowRight size={17} />
           </button>
         </div>
       </section>
 
-      <section className="guide-section" aria-labelledby="care-title">
-        <div className="section-title-row">
-          <div>
-            <h2 id="care-title">Panduan Perawatan</h2>
-            <p>Empat kebiasaan utama yang membuat tanaman cabai tumbuh sehat.</p>
-          </div>
+      <section className="media-link card" aria-label="Tutorial dan ebook">
+        <span className="media-link-icon">
+          <PlayCircle size={22} />
+        </span>
+        <div className="media-link-text">
+          <strong>Video Tutorial & Ebook</strong>
+          <span>Tonton panduan dan baca ebook.</span>
         </div>
+        <button type="button" className="btn btn-primary btn-sm" onClick={() => onNavigate('media')}>
+          Buka
+        </button>
+      </section>
+
+      <section className="guide-section" id="perawatan" aria-label="Panduan perawatan">
         <div className="care-grid">
           {CARE_GUIDES.map((guide) => {
-            const Icon = CARE_ICONS[guide.id] ?? Leaf
             const isOpen = openCare === guide.id
             return (
               <article key={guide.id} className={`care-item card ${isOpen ? 'open' : ''}`}>
@@ -188,15 +173,10 @@ export default function Guide() {
                   aria-expanded={isOpen}
                   onClick={() => setOpenCare(isOpen ? null : guide.id)}
                 >
-                  <span className={`care-icon care-${guide.id}`}>
-                    <Icon size={21} />
-                  </span>
+                  <img className="care-thumb" src={guide.image} alt="" />
                   <span className="care-text">
                     <strong>{guide.title}</strong>
                     <span>{guide.subtitle}</span>
-                  </span>
-                  <span className="care-freq">
-                    <Clock size={12} /> {guide.frequency}
                   </span>
                   <ChevronDown className="care-chevron" size={18} />
                 </button>
@@ -217,32 +197,45 @@ export default function Guide() {
 
       <section className="guide-section" id="tahapan" aria-labelledby="stage-title">
         <div className="section-title-row">
-          <div>
-            <h2 id="stage-title">Tahapan Budidaya Cabai</h2>
-            <p>Kenali apa yang tanaman butuhkan di setiap fase.</p>
-          </div>
+          <h2 id="stage-title">Tahapan Budidaya Cabai</h2>
         </div>
-        <div className="stage-guide-grid">
+        <div className="stage-accordion">
           {STAGE_GUIDES.map((guide, index) => {
             const meta = STAGES[guide.stage as StageKey]
+            const isOpen = openStage === guide.stage
             return (
-              <article key={guide.stage} className={`stage-guide card stage-card-${guide.stage}`}>
-                <div className="stage-guide-top">
+              <article
+                key={guide.stage}
+                className={`stage-guide card stage-card-${guide.stage} ${isOpen ? 'open' : ''}`}
+              >
+                <button
+                  type="button"
+                  className="stage-head"
+                  aria-expanded={isOpen}
+                  onClick={() => setOpenStage(isOpen ? null : guide.stage)}
+                >
                   <span className="stage-number">0{index + 1}</span>
-                  <div>
-                    <span className={`stage-pill stage-${guide.stage}`}>{meta.label}</span>
-                    <span className="stage-range">{meta.range}</span>
+                  <span className="stage-head-text">
+                    <span className="stage-meta">
+                      <span className={`stage-pill stage-${guide.stage}`}>{meta.label}</span>
+                      <span className="stage-range">{meta.range}</span>
+                    </span>
+                    <strong>{guide.title}</strong>
+                  </span>
+                  <ChevronDown className="care-chevron" size={18} />
+                </button>
+                <div className={`care-body ${isOpen ? 'open' : ''}`}>
+                  <div className="care-body-inner stage-body">
+                    <p>{guide.summary}</p>
+                    <ul>
+                      {guide.tips.map((tip) => (
+                        <li key={tip}>
+                          <CheckCircle2 size={15} /> <span>{tip}</span>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 </div>
-                <h3>{guide.title}</h3>
-                <p>{guide.summary}</p>
-                <ul>
-                  {guide.tips.map((tip) => (
-                    <li key={tip}>
-                      <CheckCircle2 size={15} /> <span>{tip}</span>
-                    </li>
-                  ))}
-                </ul>
               </article>
             )
           })}
@@ -251,10 +244,7 @@ export default function Guide() {
 
       <section className="guide-section detect-section" aria-labelledby="detect-title">
         <div className="section-title-row">
-          <div>
-            <h2 id="detect-title">Deteksi Masalah Tanaman</h2>
-            <p>Unggah foto daun untuk melihat kemungkinan masalah dan langkah awal penanganannya.</p>
-          </div>
+          <h2 id="detect-title">Deteksi Masalah Tanaman</h2>
           <span className="soft-badge">
             <ScanLine size={14} /> Deteksi dini
           </span>
@@ -284,7 +274,7 @@ export default function Guide() {
                     <>
                       <span className="scan-line" aria-hidden="true" />
                       <span className="scan-status">
-                        <ScanLine size={15} /> Menganalisis warna & pola daun...
+                        <ScanLine size={15} /> Menganalisis foto...
                       </span>
                     </>
                   )}
@@ -295,7 +285,7 @@ export default function Guide() {
                     <ImagePlus size={28} />
                   </span>
                   <strong>Tarik foto daun ke sini</strong>
-                  <span>atau pilih foto dari perangkat · JPG, PNG, WEBP · maks. 8 MB</span>
+                  <span>JPG, PNG, WEBP · maks. 8 MB</span>
                 </div>
               )}
             </div>
@@ -328,7 +318,7 @@ export default function Guide() {
             </div>
 
             <div className="sample-row">
-              <span>Belum punya foto? Coba contoh:</span>
+              <span>Coba contoh:</span>
               <button
                 type="button"
                 className={picked?.sample === 'spot' ? 'active' : ''}
@@ -350,8 +340,7 @@ export default function Guide() {
             {error && <p className="form-error">{error}</p>}
 
             <p className="detect-tip">
-              <Lightbulb size={15} /> Gunakan foto satu daun dari jarak 15–20 cm dengan cahaya
-              cukup. Foto yang jelas memberi hasil lebih baik.
+              <Lightbulb size={15} /> Foto satu daun dari jarak 15–20 cm dengan cahaya cukup.
             </p>
           </div>
 
@@ -366,23 +355,9 @@ export default function Guide() {
                   <ShieldCheck size={30} />
                 </span>
                 <h3>Hasil deteksi muncul di sini</h3>
-                <p>
-                  Unggah foto daun cabai, lalu tekan <strong>Analisis Sekarang</strong>. Kami akan
-                  memberi perkiraan masalah dan langkah awal penanganannya.
-                </p>
-                <ol className="result-steps">
-                  <li>
-                    <span>1</span> Foto satu daun dari dekat
-                  </li>
-                  <li>
-                    <span>2</span> Pastikan cahaya cukup dan tidak buram
-                  </li>
-                  <li>
-                    <span>3</span> Baca langkah penanganan yang disarankan
-                  </li>
-                </ol>
+                <p>Unggah foto daun, lalu tekan Analisis Sekarang.</p>
                 <p className="mini-disclaimer">
-                  Alat bantu skrining awal, bukan diagnosis laboratorium.
+                  Skrining awal, bukan diagnosis laboratorium.
                 </p>
               </div>
             )}
@@ -393,7 +368,7 @@ export default function Guide() {
                   <ScanLine size={28} />
                 </span>
                 <h3>Memeriksa foto...</h3>
-                <p>Mencocokkan warna, bercak, dan pola daun pada foto.</p>
+                <p>Mencocokkan warna dan pola daun.</p>
                 <div className="skeleton-lines" aria-hidden="true">
                   <i />
                   <i />
@@ -421,7 +396,7 @@ export default function Guide() {
                   </span>
                   <div>
                     <h3>{result.title}</h3>
-                    <p>Kemungkinan berdasarkan warna dan pola pada foto</p>
+                    <p>Perkiraan dari warna dan pola foto</p>
                   </div>
                 </div>
 
@@ -450,8 +425,8 @@ export default function Guide() {
                 </ol>
 
                 <p className="result-disclaimer">
-                  <ShieldAlert size={15} /> Hasil ini perkiraan awal, bukan diagnosis
-                  laboratorium. Untuk kepastian, konsultasikan dengan penyuluh pertanian.
+                  <ShieldAlert size={15} /> Hasil ini perkiraan awal. Konfirmasi ke penyuluh
+                  pertanian.
                 </p>
 
                 <button type="button" className="btn btn-ghost btn-sm" onClick={resetDetection}>

@@ -776,10 +776,10 @@ button:disabled {
 .hero {
   position: relative;
   isolation: isolate;
-  min-height: 318px;
+  min-height: 236px;
   display: flex;
   align-items: center;
-  padding: 32px 34px;
+  padding: 28px 30px;
   border-radius: 28px;
   overflow: hidden;
   background: linear-gradient(120deg, #0c3420 0%, #155a32 55%, #237a43 100%);
@@ -832,7 +832,7 @@ button:disabled {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 14px;
+  gap: 13px;
 }
 
 .hero-chip {
@@ -866,8 +866,17 @@ button:disabled {
   color: rgba(238, 248, 235, 0.84);
 }
 
-.hero .btn {
+.hero .btn,
+.guide-hero .btn {
   margin-top: 2px;
+  background: #fff;
+  color: #123d26;
+  box-shadow: 0 8px 20px rgba(10, 40, 23, 0.22);
+}
+
+.hero .btn:hover:not(:disabled),
+.guide-hero .btn:hover:not(:disabled) {
+  background: #f1f8ea;
 }
 
 .section-title-row {
@@ -896,23 +905,33 @@ button:disabled {
 .features-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 13px;
+  gap: 12px;
 }
 
 .feature-card {
   position: relative;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 12px;
-  min-height: 134px;
-  padding: 16px 15px 15px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 106px;
+  padding: 14px 10px;
   border: 1px solid var(--line);
   border-radius: 20px;
   background: #fff;
   box-shadow: var(--shadow-soft);
-  text-align: left;
+  text-align: center;
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.feature-card strong {
+  font-size: 13.5px;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  text-wrap: balance;
 }
 
 .feature-card:hover {
@@ -1522,35 +1541,38 @@ button:disabled {
   .bottom-link {
     flex: 1;
     display: flex;
-    flex-direction: column;
     align-items: center;
-    gap: 3px;
+    justify-content: center;
     padding: 4px 2px;
     border: 0;
-    border-radius: 16px;
     background: none;
-    font-size: 12.5px;
-    font-weight: 700;
-    line-height: 1.2;
-    color: #7b8a80;
+    color: #6f8175;
   }
 
   .bottom-icon {
-    width: 42px;
-    height: 32px;
+    width: 48px;
+    height: 36px;
     display: grid;
     place-items: center;
-    border-radius: 12px;
+    border-radius: 13px;
     transition: background 0.18s ease, color 0.18s ease;
   }
 
   .bottom-link.active {
-    color: var(--green-800);
+    color: #fff;
   }
 
   .bottom-link.active .bottom-icon {
-    background: #e9f7dd;
-    color: var(--green-700);
+    background: var(--green-700);
+    color: #fff;
+  }
+
+  .saved-chip {
+    width: 34px;
+    height: 34px;
+    justify-content: center;
+    padding: 0;
+    color: var(--green-600);
   }
 
   .toast {
@@ -1560,35 +1582,29 @@ button:disabled {
 
 @media (max-width: 700px) {
   .features-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 11px;
+    gap: 10px;
   }
 
   .feature-card {
-    min-height: 132px;
-    padding: 14px 13px 13px;
+    min-height: 98px;
+    padding: 12px 6px;
     border-radius: 18px;
-    gap: 11px;
+    gap: 8px;
   }
 
   .feature-icon {
-    width: 39px;
-    height: 39px;
+    width: 38px;
+    height: 38px;
     border-radius: 12px;
   }
 
-  .feature-text strong {
-    font-size: 16px;
-  }
-
-  .feature-arrow {
-    top: 15px;
-    right: 13px;
+  .feature-card strong {
+    font-size: 12.5px;
   }
 
   .hero {
-    min-height: 300px;
-    padding: 24px 20px;
+    min-height: 216px;
+    padding: 22px 20px;
     border-radius: 24px;
   }
 
@@ -1665,8 +1681,20 @@ button:disabled {
   }
 
   .hero {
-    min-height: 286px;
-    padding: 21px 17px;
+    min-height: 206px;
+    padding: 20px 17px;
+  }
+
+  .page-home {
+    gap: 16px;
+  }
+
+  .potensi-card {
+    min-height: 132px;
+  }
+
+  .potensi-info strong {
+    font-size: 26px;
   }
 
   .hero-content {

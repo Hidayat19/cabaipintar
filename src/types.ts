@@ -3,6 +3,7 @@ export type View =
   | 'garden'
   | 'schedule'
   | 'guide'
+  | 'media'
   | 'profit'
   | 'harvest'
   | 'plan'

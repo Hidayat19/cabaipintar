@@ -1,0 +1,193 @@
+/* ============ Tutorial & Ebook ============ */
+
+.media-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 20px;
+}
+
+.media-link-icon {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #ffece6;
+  color: #d64424;
+}
+
+.media-link-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.media-link-text strong {
+  font-size: 15.5px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.media-link-text span {
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.media-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 14px;
+}
+
+.video-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 22px;
+}
+
+.media-card-head {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.media-card-icon {
+  width: 40px;
+  height: 40px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+}
+
+.media-card-head h3 {
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+}
+
+.media-card-head p {
+  margin-top: 2px;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.video-player {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+  background: #0f2417;
+  object-fit: contain;
+}
+
+.ebook-card {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  padding: 14px;
+  border-radius: 22px;
+}
+
+.ebook-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+}
+
+.ebook-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ebook-frame {
+  width: 100%;
+  height: min(72vh, 760px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #f4f7ef;
+}
+
+.media-empty,
+.media-missing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 34px 20px;
+  border-radius: 22px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.media-missing {
+  border-style: dashed;
+  box-shadow: none;
+}
+
+.media-missing-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  background: #eef7e6;
+  color: var(--green-600);
+}
+
+.media-missing strong,
+.media-empty strong {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.media-missing span:last-child {
+  max-width: 360px;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.media-missing code {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--green-700);
+}
+
+@media (max-width: 520px) {
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ebook-actions {
+    width: 100%;
+  }
+
+  .ebook-actions .btn {
+    flex: 1;
+  }
+
+  .ebook-frame {
+    height: 62vh;
+  }
+}

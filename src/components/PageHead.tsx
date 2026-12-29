@@ -3,7 +3,7 @@ import { ArrowLeft } from 'lucide-react'
 
 interface PageHeadProps {
   title: string
-  subtitle: string
+  subtitle?: string
   action?: ReactNode
   back?: { label: string; onClick: () => void }
 }
@@ -18,7 +18,7 @@ export default function PageHead({ title, subtitle, action, back }: PageHeadProp
           </button>
         )}
         <h1>{title}</h1>
-        <p>{subtitle}</p>
+        {subtitle && <p>{subtitle}</p>}
       </div>
       {action && <div className="page-head-action">{action}</div>}
     </header>
